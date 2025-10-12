@@ -1,0 +1,1 @@
+# Solution Definition Document for Chit Management System
