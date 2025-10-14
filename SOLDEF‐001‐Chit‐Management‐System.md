@@ -1,12 +1,6 @@
 # Solution Definition Document for Chit Management System
 
-Chit Fund -->> A rotating savings and credit scheme involving a fixed number of members contributing monthly.
-Face Value -->> The total value of the chit fund (e.g., ₹1,00,000).
-Bid Amount -->> The discount offered by the winning member to get the chit.
-Provider -->> The organizer of the chit fund.
-Member Payment -->> The amount each member pays per month after bid deduction.
-Provider Profit -->> The portion of the bid amount distributed among members or retained by the provider.
-
+Chit Fund -->> A rotating savings and credit scheme involving a fixed number of members contributing monthly,calculate the Face Value, The discount offered by the winning member to get the chit, The organizer of the chit fund, The amount each member pays per month after bid deduction, The portion of the bid amount distributed among members or retained by the provider.
 
 ## Requirements 
 
