@@ -1,90 +1,111 @@
-# Solution Definition Document for Chit Management System
+# 🧾 Chit Funds Feature – Requirements (Simple Version)
 
-Chit Fund -->> A rotating savings and credit scheme involving a fixed number of members contributing monthly,calculate the Face Value, The discount offered by the winning member to get the chit, The organizer of the chit fund, The amount each member pays per month after bid deduction, The portion of the bid amount distributed among members or retained by the provider.
+---
 
-## Requirements 
+## **Executive Summary**
+The **Chit Funds feature** helps users manage **chit fund investments**.  
+It lets users **add providers**, **record monthly bids**, and **calculate profits and payments** automatically.  
+This makes tracking **member contributions** and **provider earnings** easy.
 
-overview of this Features:
+---
 
-   -->>The Chit Funds feature helps users manage chit fund investments.
+## **Purpose**
+The purpose of this module is to:
+- **Automate** chit fund records and calculations.  
+- **Save time** and **reduce mistakes** in manual tracking.  
+- Keep all **chit details in one place**.
 
-   -->>It lets users add providers, record monthly bids, and calculate profits and payments automatically.
+---
 
-   -->>This makes tracking member contributions and provider earnings easy.
+## **Goals and Objectives**
 
-Purpose:
+### **Goals**
+- Build a simple system to manage **monthly chits**.  
+- Show **clear calculations** for each bid.  
+- Keep **accurate records** of all transactions.
 
-   -->>Automate chit fund records and calculations.
+### **Objectives**
+- Create chit with **face value**, **members**, and **frequency**.  
+- Record **monthly bids** and **calculate profit/loss**.  
+- View **summary** of total payments and provider earnings.
 
-   -->>Save time and reduce mistakes in manual tracking.
+---
 
-   -->>Keep all chit details in one place.
+## **Scope**
 
-Goals:
+### **Included**
+- Create, view, update, delete **chit fund details**.  
+- Record **monthly bids** and calculate **results**.  
+- Manage **provider details** like name and phone number.
 
-   -->>Build a simple system to manage monthly chits.
+### **Not Included**
+- Online payments.  
+- SMS or email notifications.  
+- Multi-country or currency support.
 
-   -->>Show clear calculations for each bid.
+---
 
-   -->>Keep accurate records of all transactions.
+## **Stakeholders**
+- **Provider:** Person who runs the chit.  
+- **Members:** People who take part in the chit.  
+- **Developer:** Builds and maintains the system.  
+- **Tester:** Checks that all features work correctly.
 
+---
 
-## Feautures 
+## **Requirements**
 
-Included:
+### **Functional Requirements**
+1. User can **create a chit** with provider info.  
+2. System must **store** provider name, phone, face value, members, and frequency.  
+3. User can **enter monthly bid** (name and amount).  
+4. System must **calculate payout, member payment, and provider profit**.  
+5. User can **view, add, delete, and update** chit data.  
+6. System shows **monthly and total summaries**.
 
-   -->>Create and manage chit funds.
+---
 
-   -->>Add/view/update/delete provider details.
+### **Non-Functional Requirements**
+- **Fast:** All calculations done quickly.  
+- **Easy to use:** Simple design for normal users.  
+- **Reliable:** Data should not be lost or wrong.  
+- **Secure:** Only allowed users can access data.  
+- **Scalable:** Can handle many chits at once.
 
-   -->>Record and calculate monthly bid transactions.
+---
 
-   -->>Display member-wise and provider-wise reports.
+## **User Requirements**
+- Easy way to **track monthly chits**.  
+- Show **clear bid and payment reports**.  
+- Option to **view old chit data** when needed.
 
-   -->>Basic authentication and user access (optional for extended version).
+---
 
-Excluded:
+## **System Requirements**
+| **Category** | **Details** |
+|---------------|-------------|
+| **Frontend** | Simple web page (Flask, HTML, CSS) |
+| **Backend** | Python for logic |
+| **Database** | SQLite or MySQL |
+| **Software** | Python 3.10+, Flask, Pandas |
+| **Hardware** | Any computer with internet and 4 GB RAM |
 
-   -->>Integration with online payment gateways.
+---
 
-   -->>Real-time notifications or SMS alerts.
+## **Release Criteria**
+- All main functions work correctly.  
+- Calculations give **100% accurate** results.  
+- Can handle at least **50 chit records**.  
+- CRUD operations (Create, Read, Update, Delete) working fine.
 
-   -->>Multi-currency or cross-country chit fund management.
+---
 
-## Tech Stack 
-
-Frontend: Simple web page (FastAPI, HTML, CSS).
-
-Backend: Python for logic.
-
-Database: MySQL for data databse.
-
-Software: Python, FastAPI, Pandas,PowerBI for visualization.
-
-## Functionaity 
-
-FR1 -->> The user must be able to create a new chit fund with provider details.
-
-FR2 -->> The system must store provider name, phone number, and chit parameters (face value, members, frequency).
-
-FR3 -->> The user must be able to record monthly bids (bidder name, bid amount, month).
-
-FR4 -->> The system must automatically calculate the winner payout, member payment, and provider profit.
-
-FR5 -->> The user must be able to view, add, remove, or update chit fund entries.
-
-FR6 -->> The system must display summaries and generate reports of chit fund performance.
-
-
-## Non Functional Requirements
-
-Performance -->> Calculations should execute within 1 second for each transaction.
-
-Usability -->> The interface must be simple, clean, and understandable for non-technical users.
-
-Reliability -->> The system should store and retrieve chit fund data without loss or corruption.
-
-Security -->> Only authorized users can access chit fund details.
-
-Scalability -->> The system should support multiple chit funds and providers.
-
+## **Glossary**
+| **Term** | **Meaning** |
+|-----------|-------------|
+| **Chit Fund** | Group saving plan where members contribute money monthly. |
+| **Face Value** | Total chit amount (e.g., ₹1,00,000). |
+| **Bid Amount** | Discount offered by the winning member. |
+| **Provider** | Person who manages the chit. |
+| **Member Payment** | Money each person pays monthly. |
+| **Provider Profit** | Profit from bid amount shared among members or kept by provider. |
