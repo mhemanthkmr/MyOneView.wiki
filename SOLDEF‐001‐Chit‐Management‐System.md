@@ -87,8 +87,6 @@ The purpose of this module is to:
 | **Frontend** | Simple web page (Flask, HTML, CSS) |
 | **Backend** | Python for logic |
 | **Database** | SQLite or MySQL |
-| **Software** | Python 3.10+, Flask, Pandas |
-| **Hardware** | Any computer with internet and 4 GB RAM |
 
 ---
 
