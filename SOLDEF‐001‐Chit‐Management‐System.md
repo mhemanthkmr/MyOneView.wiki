@@ -36,12 +36,15 @@ The purpose of this module is to:
 ### **Included**
 - Create, view, update, delete **chit fund details**.  
 - Record **monthly bids** and calculate **results**.  
-- Manage **provider details** like name and phone number.
+- Manage **provider details** like name and phone number.  
+- Track **liabilities** related to chit funds (e.g., unpaid member amounts, pending bids, or provider dues).  
+- Display **summary of total assets vs liabilities** for better financial insight.
 
 ### **Not Included**
 - Online payments.  
 - SMS or email notifications.  
 - Multi-country or currency support.
+
 
 ---
 
